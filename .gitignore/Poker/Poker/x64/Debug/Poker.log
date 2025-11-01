@@ -1,0 +1,6 @@
+﻿  main.cpp
+C:\Users\tabi2\OneDrive\Pulpit\Pracka domowa 4 Poker - Jakub Tabiszewski\Poker\Poker\main.cpp(246,17): warning C4566: character represented by universal-character-name '\u0105' cannot be represented in the current code page (1252)
+C:\Users\tabi2\OneDrive\Pulpit\Pracka domowa 4 Poker - Jakub Tabiszewski\Poker\Poker\main.cpp(250,17): warning C4566: character represented by universal-character-name '\u0105' cannot be represented in the current code page (1252)
+C:\Users\tabi2\OneDrive\Pulpit\Pracka domowa 4 Poker - Jakub Tabiszewski\Poker\Poker\main.cpp(254,17): warning C4566: character represented by universal-character-name '\u0105' cannot be represented in the current code page (1252)
+C:\Users\tabi2\OneDrive\Pulpit\Pracka domowa 4 Poker - Jakub Tabiszewski\Poker\Poker\main.cpp(258,17): warning C4566: character represented by universal-character-name '\u0105' cannot be represented in the current code page (1252)
+  Poker.vcxproj -> C:\Users\tabi2\OneDrive\Pulpit\Pracka domowa 4 Poker - Jakub Tabiszewski\Poker\Poker\x64\Debug\Poker.exe
